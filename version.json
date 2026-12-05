@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "0.9.6",
-  "notes": "Démarrage et défilement plus rapides : l'appli est précompilée pour les écrans les plus utilisés (guide, chaînes, recherche).",
+  "versionCode": 24,
+  "versionName": "0.9.7",
+  "notes": "Diagnostics plus clair : le test de connexion respecte le HTTPS du serveur et affiche « Serveur injoignable » quand le serveur ne répond pas. Défilement un peu plus fluide.",
   "downloader": {
     "arm64-v8a": "9436702",
     "armeabi-v7a": "9562453"

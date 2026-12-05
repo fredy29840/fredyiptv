@@ -36,6 +36,13 @@ En cas de doute sur l'architecture : prendre **arm64-v8a** d'abord ; si
 3. Entrer l'URL du lien direct ci-dessus (arm64-v8a en général).
 4. Installer, ouvrir, se connecter au serveur.
 
+## Nouveautés v0.9.7 (mise à jour depuis l'appli seulement)
+
+- **Diagnostics** : le test de connexion utilise le HTTPS quand le serveur est réglé en
+  HTTPS, et le test de débit affiche « Serveur injoignable » au lieu de « Aucun flux
+  testable » quand le serveur ne répond pas.
+- **Fluidité** : moins de redessins inutiles dans les listes et le guide.
+
 ## Nouveautés v0.9.6 (mise à jour depuis l'appli seulement)
 
 - **Plus rapide** : démarrage et premiers défilements accélérés (profil de précompilation
