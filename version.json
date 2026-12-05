@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "0.9.7",
-  "notes": "Diagnostics plus clair : le test de connexion respecte le HTTPS du serveur et affiche « Serveur injoignable » quand le serveur ne répond pas. Défilement un peu plus fluide.",
+  "versionCode": 25,
+  "versionName": "0.9.8",
+  "notes": "Diagnostics : le test de débit fonctionne sur les gros catalogues (Rapido) au lieu d'afficher « Aucun flux testable » sur les boîtiers peu puissants.",
   "downloader": {
     "arm64-v8a": "9436702",
     "armeabi-v7a": "9562453"

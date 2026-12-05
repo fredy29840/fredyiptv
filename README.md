@@ -36,6 +36,12 @@ En cas de doute sur l'architecture : prendre **arm64-v8a** d'abord ; si
 3. Entrer l'URL du lien direct ci-dessus (arm64-v8a en général).
 4. Installer, ouvrir, se connecter au serveur.
 
+## Nouveautés v0.9.8 (mise à jour depuis l'appli seulement)
+
+- **Diagnostics** : le test de débit ne télécharge plus tout le catalogue pour trouver un
+  flux à mesurer. Sur les gros serveurs (Rapido) et les boîtiers peu puissants, il
+  affichait à tort « Aucun flux testable sur ce compte ».
+
 ## Nouveautés v0.9.7 (mise à jour depuis l'appli seulement)
 
 - **Diagnostics** : le test de connexion utilise le HTTPS quand le serveur est réglé en
