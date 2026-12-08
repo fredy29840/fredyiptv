@@ -36,6 +36,18 @@ En cas de doute sur l'architecture : prendre **arm64-v8a** d'abord ; si
 3. Entrer l'URL du lien direct ci-dessus (arm64-v8a en général).
 4. Installer, ouvrir, se connecter au serveur.
 
+## Nouveautés v0.9.9 (mise à jour depuis l'appli seulement)
+
+- **Port bloqué** : si le port du serveur ne répond pas (bloqué par la box ou le
+  fournisseur d'accès, ou HTTPS annoncé mais fermé), l'appli essaie toute seule le port
+  8080 puis 80, en http, et enregistre dans le profil celui qui marche. Le port saisi
+  n'est plus remplacé par celui annoncé par le serveur.
+- **Contrôle parental** : après le code PIN, les chaînes d'un groupe verrouillé
+  s'affichent tout de suite (le groupe restait vide jusqu'au rechargement du guide).
+- **Chaînes bloquées en chargement** : certains flux ont l'audio et la vidéo décalés ;
+  ExoPlayer restait en chargement puis affichait « Flux bloqué ». L'appli bascule
+  maintenant toute seule sur VLC au bout de 3 secondes.
+
 ## Nouveautés v0.9.8 (mise à jour depuis l'appli seulement)
 
 - **Diagnostics** : le test de débit ne télécharge plus tout le catalogue pour trouver un

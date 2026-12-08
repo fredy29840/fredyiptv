@@ -1,7 +1,7 @@
 {
-  "versionCode": 25,
-  "versionName": "0.9.8",
-  "notes": "Diagnostics : le test de débit fonctionne sur les gros catalogues (Rapido) au lieu d'afficher « Aucun flux testable » sur les boîtiers peu puissants.",
+  "versionCode": 26,
+  "versionName": "0.9.9",
+  "notes": "Port bloqué par la box : l'appli essaie toute seule le port 8080 puis 80. Groupes verrouillés : les chaînes s'affichent dès le code PIN saisi. Chaînes qui restaient en chargement : bascule automatique sur VLC.",
   "downloader": {
     "arm64-v8a": "9436702",
     "armeabi-v7a": "9562453"
