@@ -36,6 +36,24 @@ En cas de doute sur l'architecture : prendre **arm64-v8a** d'abord ; si
 3. Entrer l'URL du lien direct ci-dessus (arm64-v8a en général).
 4. Installer, ouvrir, se connecter au serveur.
 
+## Nouveautés v0.9.10 (mise à jour depuis l'appli seulement)
+
+- **Veille** : la TV ne se met plus en veille pendant une chaîne lancée depuis le guide
+  (l'aperçu annulait la demande du plein écran en se fermant).
+- **Son** : certaines chaînes envoient l'audio très décalé de l'image ; l'appli le recale
+  (chaînes muettes, ou image sans son).
+- **Guide** : plus de lignes vides après la fin des données du programme TV, remplies de
+  cases « Pas d'information » ; DROITE depuis les groupes arrive sur la case en cours,
+  DROITE au bout d'une ligne ne saute plus sur la ligne du dessus, RETOUR revient bien à
+  l'heure actuelle ; défilement plus fluide.
+- **Barre latérale** : GAUCHE met le focus sur la rubrique en cours (TV, Films, Séries).
+- **Enregistrements** : ● rouge devant la chaîne en cours d'enregistrement dans le guide ;
+  retour du lecteur sur la ligne lue ; dossiers vides supprimés ; enregistrement refusé
+  s'il reste moins de 700 Mo, arrêté sous 400 Mo.
+- **Ligne occupée** : sur un refus du serveur (403), l'appli dit si l'abonnement a expiré
+  ou si la ligne est sans doute déjà utilisée sur un autre appareil.
+- **Mise à jour** : l'appli vérifie l'empreinte de l'APK téléchargé avant de l'installer.
+
 ## Nouveautés v0.9.9 (mise à jour depuis l'appli seulement)
 
 - **Port bloqué** : si le port du serveur ne répond pas (bloqué par la box ou le

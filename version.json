@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "0.9.9",
-  "notes": "Port bloqué par la box : l'appli essaie toute seule le port 8080 puis 80. Groupes verrouillés : les chaînes s'affichent dès le code PIN saisi. Chaînes qui restaient en chargement : bascule automatique sur VLC.",
+  "versionCode": 27,
+  "versionName": "0.9.10",
+  "notes": "Guide : plus de lignes vides après la fin du programme TV, focus plus sûr (DROITE, RETOUR, barre latérale). La TV ne se met plus en veille pendant une chaîne lancée depuis le guide. Son revenu sur certaines chaînes. Enregistrement en cours signalé dans le guide. Message clair quand la ligne est déjà utilisée ailleurs.",
   "downloader": {
     "arm64-v8a": "9436702",
     "armeabi-v7a": "9562453"
@@ -10,5 +10,10 @@
     "arm64-v8a": "https://github.com/fredy29840/fredyiptv/raw/main/apk/maj/fredyiptv-arm64-v8a.apk",
     "armeabi-v7a": "https://github.com/fredy29840/fredyiptv/raw/main/apk/maj/fredyiptv-armeabi-v7a.apk",
     "x86_64": "https://github.com/fredy29840/fredyiptv/raw/main/apk/maj/fredyiptv-x86_64.apk"
+  },
+  "sha256": {
+    "arm64-v8a": "94bd42da79cb8f395e6ca0289db5dabefbf936a62a89120af6255f64e5bf6744",
+    "armeabi-v7a": "ca3438f573409004f5571dcdf5891818c7506f513d0c0482c1c88507110e6da6",
+    "x86_64": "06351954e8ac75f0a9e00d1b9aa4128f37056156bef08edc72dcf17ab7f7f164"
   }
 }
