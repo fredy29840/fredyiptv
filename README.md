@@ -2,6 +2,17 @@
 
 APK de l'app IPTV perso (client Xtream Codes / M3U, usage privé famille).
 
+## Page d'installation et de mise à jour
+
+**https://breizh-iptv.pages.dev** : toujours la dernière version.
+
+| Adresse à taper dans Downloader | APK |
+|---|---|
+| `breizh-iptv.pages.dev/tv` | arm64-v8a (64 bits) |
+| `breizh-iptv.pages.dev/tv32` | armeabi-v7a (32 bits, ou si « app non installée ») |
+
+Sources de la page : `site/` (Cloudflare Pages, redirections vers `apk/maj/`).
+
 ## Code Downloader (Android TV / Fire TV)
 
 Dans l'app **Downloader**, taper simplement le code :

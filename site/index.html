@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BREIZH IPTV</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#131619">
+<link rel="icon" href="icone.png">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#131619;color:#fff;color-scheme:dark;font:17px/1.55 system-ui,Roboto,"Segoe UI",sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,5vw,60px) max(5vw,18px)}
+.band>*{max-width:1040px;margin-inline:auto}
+.logo{display:block;width:min(560px,100%);height:auto;margin-bottom:22px}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.1;margin-block:0 10px}
+h2{font-size:clamp(24px,3.4vw,32px);line-height:1.15;margin-block:0 18px}
+h3{font-size:19px;margin:0 0 6px}
+p{margin-block:0 14px;text-wrap:pretty}
+.gris{color:#b9bfc5}
+.btn{display:inline-block;background:#e50914;color:#fff;font-weight:700;font-size:20px;text-decoration:none;padding:15px 26px;border-radius:10px;margin:8px 0 16px}
+.btn:hover{background:#c40812}
+a{color:inherit}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.raies{height:60px;background:repeating-linear-gradient(#fff 0 12px,#0a0a0a 12px 24px)}
+.blanc{background:#fff;color:#131619;color-scheme:light}
+.blanc :focus-visible{outline-color:#131619}
+.deux{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:34px 56px}
+ol{margin:0;padding-left:1.3em}li{margin-bottom:10px}
+.adr{display:block;font-size:clamp(22px,5.4vw,31px);font-weight:700;line-height:1.2;margin:2px 0 4px;overflow-wrap:anywhere}
+.adrs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:22px 56px;margin-block:0 30px}
+.adrs p{margin:0;color:#4b5258}
+</style>
+</head>
+<body>
+<header class="band">
+  <div>
+    <img class="logo" src="logo.png" width="885" height="230" alt="BREIZH IPTV, votre guide de chaînes">
+    <h1>Installer ou mettre à jour l'appli</h1>
+    <p class="gris" id="version">Dernière version, pour Android 7 et plus.</p>
+    <a class="btn" href="/tv">Télécharger pour Android</a>
+    <p class="gris">Téléphone, tablette, box ou TV. Si Android répond «&nbsp;application non installée&nbsp;»,
+      prendre la <a href="/tv32">version 32 bits</a>.</p>
+  </div>
+</header>
+<div class="raies" aria-hidden="true"></div>
+<section class="band blanc">
+  <h2>Sur la TV, avec Downloader</h2>
+  <div class="adrs">
+    <div><p>Adresse à taper</p><b class="adr">breizh-iptv.pages.dev/tv</b></div>
+    <div><p>Si «&nbsp;application non installée&nbsp;»</p><b class="adr">breizh-iptv.pages.dev/tv32</b></div>
+  </div>
+  <ol>
+    <li>Installer <b>Downloader</b> (AFTVnews) depuis le magasin d'applis de la TV.</li>
+    <li>Autoriser Downloader à installer des applis inconnues : Paramètres → Applications → Accès spécial → Installer des applis inconnues. Sur Fire TV : Paramètres → Ma Fire TV → Options pour les développeurs.</li>
+    <li>Ouvrir Downloader, taper l'adresse ci-dessus, puis valider.</li>
+    <li>À la fin du téléchargement, choisir <b>Installer</b>, puis ouvrir l'appli et entrer ses identifiants.</li>
+  </ol>
+</section>
+<section class="band">
+  <div class="deux">
+    <div>
+      <h2>Appli déjà installée</h2>
+      <p>L'appli annonce la nouvelle version à l'ouverture. Accepter, puis confirmer «&nbsp;Installer&nbsp;».</p>
+      <p>Pas d'annonce ? Aller dans <b>Paramètres → Mise à jour</b> (sur les anciennes versions : Paramètres → Général → Rechercher une mise à jour).</p>
+      <p>Autre moyen : réinstaller depuis cette page, sans désinstaller. Profils, favoris et historique sont gardés.</p>
+    </div>
+    <div id="nouveau" hidden>
+      <h2 id="titre"></h2>
+      <p id="notes"></p>
+    </div>
+  </div>
+</section>
+<script>
+fetch('https://raw.githubusercontent.com/fredy29840/fredyiptv/main/version.json')
+  .then(r => r.ok ? r.json() : Promise.reject(r.status))
+  .then(v => {
+    const $ = id => document.getElementById(id);
+    $('version').textContent = 'Version ' + v.versionName + ', pour Android 7 et plus.';
+    $('titre').textContent = 'Nouveau dans la ' + v.versionName;
+    $('notes').textContent = v.notes;
+    $('nouveau').hidden = false;
+  })
+  .catch(() => {});
+</script>
+</body>
+</html>
