@@ -16,7 +16,7 @@ Dans l'app **Downloader**, taper simplement le code :
 ## Téléchargement Downloader (v0.9.1)
 
 Ces fichiers restent en **0.9.1** : première installation seulement. Les versions
-suivantes s'installent depuis l'appli (Paramètres → Général → « Installer la version »),
+suivantes s'installent depuis l'appli (fenêtre à l'ouverture, ou Paramètres → Mise à jour),
 qui les télécharge dans `apk/maj/`.
 
 | Appareil | APK | Lien direct |
@@ -35,6 +35,15 @@ En cas de doute sur l'architecture : prendre **arm64-v8a** d'abord ; si
    (Paramètres → Applications → Accès spécial → Installer apps inconnues).
 3. Entrer l'URL du lien direct ci-dessus (arm64-v8a en général).
 4. Installer, ouvrir, se connecter au serveur.
+
+## Nouveautés v0.9.11 (mise à jour depuis l'appli seulement)
+
+- **Paramètres** en grandes tuiles, sections plus courtes, textes plus lisibles
+- **Écran Groupes** : afficher, masquer et ranger les groupes, par langue
+- **Guide** : noms de chaînes lisibles (« FR - » et « FHD » retirés, colonne plus large)
+- **Panne du serveur** : le guide, les films et les séries réessaient seuls
+- **Lecture refusée (401)** : le message dit si l'abonnement est expiré, le mot de passe refusé ou la ligne sans doute déjà utilisée
+- **Mise à jour** : une fenêtre l'annonce à l'ouverture
 
 ## Nouveautés v0.9.10 (mise à jour depuis l'appli seulement)
 
