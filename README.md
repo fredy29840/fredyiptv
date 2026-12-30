@@ -36,6 +36,11 @@ En cas de doute sur l'architecture : prendre **arm64-v8a** d'abord ; si
 3. Entrer l'URL du lien direct ci-dessus (arm64-v8a en général).
 4. Installer, ouvrir, se connecter au serveur.
 
+## Nouveautés v0.9.12 (mise à jour depuis l'appli seulement)
+
+- **Fiches de films** : « Réponse illisible » corrigé sur le serveur Rapido, avec l'image de fond
+- **Séries** : même tolérance pour les fiches au format inhabituel
+
 ## Nouveautés v0.9.11 (mise à jour depuis l'appli seulement)
 
 - **Paramètres** en grandes tuiles, sections plus courtes, textes plus lisibles
